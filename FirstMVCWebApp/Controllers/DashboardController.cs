@@ -36,5 +36,13 @@ namespace FirstMVCWebApp.Controllers
             await context.SaveChangesAsync();
             return RedirectToAction("Index");
         }
+
+        public async Task<IActionResult> DeleteProduct(int productid)
+        {
+            var product = context.Products.FirstOrDefault(x => x.Id == productid);
+            context.Products.Remove(product);
+            await context.SaveChangesAsync();
+            return RedirectToAction("Index");
+        }
     }
 }
