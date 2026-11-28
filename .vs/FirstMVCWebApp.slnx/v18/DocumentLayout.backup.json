@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "C:\\Projects\\FirstMVCWebApp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{21FB9A66-5094-A9C6-8EF3-B344CDF5B58C}|FirstMVCWebApp\\FirstMVCWebApp.csproj|c:\\projects\\firstmvcwebapp\\firstmvcwebapp\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{21FB9A66-5094-A9C6-8EF3-B344CDF5B58C}|FirstMVCWebApp\\FirstMVCWebApp.csproj|solutionrelative:firstmvcwebapp\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{21FB9A66-5094-A9C6-8EF3-B344CDF5B58C}|FirstMVCWebApp\\FirstMVCWebApp.csproj|c:\\projects\\firstmvcwebapp\\firstmvcwebapp\\views\\dashboard\\productform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{21FB9A66-5094-A9C6-8EF3-B344CDF5B58C}|FirstMVCWebApp\\FirstMVCWebApp.csproj|solutionrelative:firstmvcwebapp\\views\\dashboard\\productform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{21FB9A66-5094-A9C6-8EF3-B344CDF5B58C}|FirstMVCWebApp\\FirstMVCWebApp.csproj|c:\\projects\\firstmvcwebapp\\firstmvcwebapp\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{21FB9A66-5094-A9C6-8EF3-B344CDF5B58C}|FirstMVCWebApp\\FirstMVCWebApp.csproj|solutionrelative:firstmvcwebapp\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21FB9A66-5094-A9C6-8EF3-B344CDF5B58C}|FirstMVCWebApp\\FirstMVCWebApp.csproj|c:\\projects\\firstmvcwebapp\\firstmvcwebapp\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21FB9A66-5094-A9C6-8EF3-B344CDF5B58C}|FirstMVCWebApp\\FirstMVCWebApp.csproj|solutionrelative:firstmvcwebapp\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{21FB9A66-5094-A9C6-8EF3-B344CDF5B58C}|FirstMVCWebApp\\FirstMVCWebApp.csproj|c:\\projects\\firstmvcwebapp\\firstmvcwebapp\\dto\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -62,11 +62,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "ProductForm.cshtml",
               "DocumentMoniker": "C:\\Projects\\FirstMVCWebApp\\FirstMVCWebApp\\Views\\Dashboard\\ProductForm.cshtml",
               "RelativeDocumentMoniker": "FirstMVCWebApp\\Views\\Dashboard\\ProductForm.cshtml",
@@ -80,7 +80,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "DashboardController.cs",
               "DocumentMoniker": "C:\\Projects\\FirstMVCWebApp\\FirstMVCWebApp\\Controllers\\DashboardController.cs",
               "RelativeDocumentMoniker": "FirstMVCWebApp\\Controllers\\DashboardController.cs",
@@ -94,13 +94,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Projects\\FirstMVCWebApp\\FirstMVCWebApp\\Views\\Dashboard\\Index.cshtml",
               "RelativeDocumentMoniker": "FirstMVCWebApp\\Views\\Dashboard\\Index.cshtml",
               "ToolTip": "C:\\Projects\\FirstMVCWebApp\\FirstMVCWebApp\\Views\\Dashboard\\Index.cshtml",
               "RelativeToolTip": "FirstMVCWebApp\\Views\\Dashboard\\Index.cshtml",
-              "ViewState": "AgIAAB0AAAAAAAAAAAAAACYAAABJAAAAAAAAAA==",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAiwCsAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-11-28T11:41:36.326Z",
               "EditorCaption": "",

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FirstMVCWebApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+25546dbc21979eee9719835bfe0465e8f1145eac")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+336c834a2424cea7218328e37dcdd0f4ce2acb66")]
 [assembly: System.Reflection.AssemblyProductAttribute("FirstMVCWebApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FirstMVCWebApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

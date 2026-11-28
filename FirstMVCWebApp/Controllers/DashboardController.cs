@@ -37,6 +37,32 @@ namespace FirstMVCWebApp.Controllers
             return RedirectToAction("Index");
         }
 
+        public IActionResult UpdateProduct(int productid)
+        {
+            var product = context.Products.Select(x => new ProductDto { Id = x.Id, ProductName = x.ProductName, Description = x.Description, Color = x.Color, Price = x.Price }).FirstOrDefault(x => x.Id == productid);
+            return View(product);
+        }
+
+        public async Task<IActionResult> UpdateEditedProduct(ProductDto dto)
+        {
+            if (dto == null)
+            {
+                ViewBag.ErrorMessage = "Please fill all required details.";
+                return View("UpdateProduct");
+            }
+
+            var product = context.Products.FirstOrDefault(x => x.Id == dto.Id);
+
+            product.ProductName = dto.ProductName;
+            product.Description = dto.Description;
+            product.Price = dto.Price;
+            product.Color = dto.Color;
+
+            await context.SaveChangesAsync();
+            return RedirectToAction("Index");   
+        }
+
+
         public async Task<IActionResult> DeleteProduct(int productid)
         {
             var product = context.Products.FirstOrDefault(x => x.Id == productid);
