@@ -11,5 +11,30 @@ namespace FirstMVCWebApp.Controllers
             var list = context.Products.Select(x => new ProductDto { Id = x.Id, ProductName = x.ProductName, Description = x.Description, Price = x.Price, Color = x.Color}).ToList();
             return View(list);
         }
+
+        public IActionResult ProductForm()
+        {
+            return View();
+        }
+
+        public async Task<IActionResult> CreateProduct(ProductDto dto)
+        {
+            if (dto == null)
+            {
+                ViewBag.ErrorMessage = "Please fill all required details.";
+                return View("ProductForm");
+            }
+
+            context.Products.Add(new Models.Product
+            {
+                ProductName = dto.ProductName,
+                Description = dto.Description,
+                Price = dto.Price,
+                Color = dto.Color
+            });
+
+            await context.SaveChangesAsync();
+            return RedirectToAction("Index");
+        }
     }
 }
