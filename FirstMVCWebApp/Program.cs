@@ -18,14 +18,32 @@ builder.Services.AddAuthentication(options =>
     options.RequireHttpsMetadata = true;
     options.SaveToken = true;
 
-    options.TokenValidationParameters = new Microsoft.IdentityModel.Tokens.TokenValidationParameters
+    options.TokenValidationParameters = new TokenValidationParameters
     {
         ValidateIssuer = false,
         ValidateAudience = false,
         ValidateLifetime = true,
         ValidateIssuerSigningKey = true,
-        IssuerSigningKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes("Xoso98Um07w3QYkGywK14VBJJK7PDi3Xz6bnDOEMBCq")),
-        ClockSkew = TimeSpan.Zero
+        IssuerSigningKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes("Xoso98Um07w3QYkGywK14VBJJK7PDi3Xz6bnDOEMBCq"))
+    };
+
+    options.Events = new JwtBearerEvents
+    {
+        OnMessageReceived = context =>
+        {
+            var token = context.Request.Cookies["Jwt_key"];
+            if (!string.IsNullOrEmpty(token))
+            {
+                context.Token = token;
+            }
+            return Task.CompletedTask;
+        },
+        OnChallenge = content =>
+        {
+            content.HandleResponse();
+            content.Response.Redirect("/");
+            return Task.CompletedTask;
+        }
     };
 });
 

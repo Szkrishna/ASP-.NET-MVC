@@ -1,9 +1,11 @@
 ﻿using FirstMVCWebApp.Data;
 using FirstMVCWebApp.Dto;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace FirstMVCWebApp.Controllers
 {
+    [Authorize]
     public class DashboardController(AppDbContext context) : Controller
     {
         public IActionResult Index()

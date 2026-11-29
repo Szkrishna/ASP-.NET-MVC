@@ -3,6 +3,10 @@ using FirstMVCWebApp.Dto;
 using FirstMVCWebApp.Models;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.IdentityModel.Tokens;
+using System.IdentityModel.Tokens.Jwt;
+using System.Security.Claims;
+using System.Text;
 
 namespace FirstMVCWebApp.Controllers
 {
@@ -61,8 +65,17 @@ namespace FirstMVCWebApp.Controllers
             }
             else
             {
+                var token = GenerateJwtToken(dto);
                 if (isUserExists.Password == dto.Password)
                 {
+                    Response.Cookies.Append("Jwt_key", token, new CookieOptions
+                    {
+                        HttpOnly = true,
+                        Secure = true,
+                        SameSite = SameSiteMode.Strict,
+                        Expires = DateTime.UtcNow.AddMinutes(30)
+                    });
+
                     return RedirectToAction("Index", "Dashboard");
                 }
                 else
@@ -71,6 +84,32 @@ namespace FirstMVCWebApp.Controllers
                     return View("Login");
                 }
             }
+        }
+
+
+        public IActionResult LogoutUser()
+        {
+            Response.Cookies.Delete("Jwt_key");
+            return RedirectToAction("Login");
+        }
+
+        private string GenerateJwtToken(UserDto dto)
+        {
+            var jwtHandler = new JwtSecurityTokenHandler();
+            var key = Encoding.UTF8.GetBytes("Xoso98Um07w3QYkGywK14VBJJK7PDi3Xz6bnDOEMBCq");
+            
+            var tokenDescriptor = new SecurityTokenDescriptor
+            {
+                Subject = new ClaimsIdentity(new[]
+                {
+                    new Claim(ClaimTypes.Name, dto.Email),
+                }),
+                Expires = DateTime.UtcNow.AddMinutes(30),
+                SigningCredentials = new SigningCredentials(new SymmetricSecurityKey(key), SecurityAlgorithms.HmacSha256)
+            };
+
+            var token = jwtHandler.CreateToken(tokenDescriptor);
+            return jwtHandler.WriteToken(token);
         }
     }
 }
