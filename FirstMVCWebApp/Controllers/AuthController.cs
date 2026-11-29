@@ -49,5 +49,28 @@ namespace FirstMVCWebApp.Controllers
             TempData["SuccessMessage"] = "User created successfully. Please log in.";
             return RedirectToAction("Login");
         }
+
+        public async Task<IActionResult> LoginUser(UserDto dto)
+        {
+            var isUserExists = _context.Users.FirstOrDefault(u => u.Email == dto.Email);
+
+            if (isUserExists == null || isUserExists.Password != dto.Password)
+            {
+                ViewBag.ErrorMessage = "User does not exist with this email or invalid password.";
+                return View("Login");
+            }
+            else
+            {
+                if (isUserExists.Password == dto.Password)
+                {
+                    return RedirectToAction("Index", "Dashboard");
+                }
+                else
+                {
+                    ViewBag.ErrorMessage = "Invalid password.";
+                    return View("Login");
+                }
+            }
+        }
     }
 }
