@@ -3,6 +3,26 @@
   "WorkspaceRootPath": "C:\\Projects\\FirstMVCWebApp\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{21FB9A66-5094-A9C6-8EF3-B344CDF5B58C}|FirstMVCWebApp\\FirstMVCWebApp.csproj|c:\\projects\\firstmvcwebapp\\firstmvcwebapp\\views\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21FB9A66-5094-A9C6-8EF3-B344CDF5B58C}|FirstMVCWebApp\\FirstMVCWebApp.csproj|solutionrelative:firstmvcwebapp\\views\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21FB9A66-5094-A9C6-8EF3-B344CDF5B58C}|FirstMVCWebApp\\FirstMVCWebApp.csproj|c:\\projects\\firstmvcwebapp\\firstmvcwebapp\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21FB9A66-5094-A9C6-8EF3-B344CDF5B58C}|FirstMVCWebApp\\FirstMVCWebApp.csproj|solutionrelative:firstmvcwebapp\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21FB9A66-5094-A9C6-8EF3-B344CDF5B58C}|FirstMVCWebApp\\FirstMVCWebApp.csproj|c:\\projects\\firstmvcwebapp\\firstmvcwebapp\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21FB9A66-5094-A9C6-8EF3-B344CDF5B58C}|FirstMVCWebApp\\FirstMVCWebApp.csproj|solutionrelative:firstmvcwebapp\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21FB9A66-5094-A9C6-8EF3-B344CDF5B58C}|FirstMVCWebApp\\FirstMVCWebApp.csproj|c:\\projects\\firstmvcwebapp\\firstmvcwebapp\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21FB9A66-5094-A9C6-8EF3-B344CDF5B58C}|FirstMVCWebApp\\FirstMVCWebApp.csproj|solutionrelative:firstmvcwebapp\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21FB9A66-5094-A9C6-8EF3-B344CDF5B58C}|FirstMVCWebApp\\FirstMVCWebApp.csproj|c:\\projects\\firstmvcwebapp\\firstmvcwebapp\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21FB9A66-5094-A9C6-8EF3-B344CDF5B58C}|FirstMVCWebApp\\FirstMVCWebApp.csproj|solutionrelative:firstmvcwebapp\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{21FB9A66-5094-A9C6-8EF3-B344CDF5B58C}|FirstMVCWebApp\\FirstMVCWebApp.csproj|c:\\projects\\firstmvcwebapp\\firstmvcwebapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{21FB9A66-5094-A9C6-8EF3-B344CDF5B58C}|FirstMVCWebApp\\FirstMVCWebApp.csproj|solutionrelative:firstmvcwebapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -26,17 +46,100 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Projects\\FirstMVCWebApp\\FirstMVCWebApp\\Views\\Auth\\Login.cshtml",
+              "RelativeDocumentMoniker": "FirstMVCWebApp\\Views\\Auth\\Login.cshtml",
+              "ToolTip": "C:\\Projects\\FirstMVCWebApp\\FirstMVCWebApp\\Views\\Auth\\Login.cshtml",
+              "RelativeToolTip": "FirstMVCWebApp\\Views\\Auth\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-29T17:27:26.529Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "C:\\Projects\\FirstMVCWebApp\\FirstMVCWebApp\\Dto\\UserDto.cs",
+              "RelativeDocumentMoniker": "FirstMVCWebApp\\Dto\\UserDto.cs",
+              "ToolTip": "C:\\Projects\\FirstMVCWebApp\\FirstMVCWebApp\\Dto\\UserDto.cs",
+              "RelativeToolTip": "FirstMVCWebApp\\Dto\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T17:25:30.2Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Projects\\FirstMVCWebApp\\FirstMVCWebApp\\Views\\Auth\\Register.cshtml",
+              "RelativeDocumentMoniker": "FirstMVCWebApp\\Views\\Auth\\Register.cshtml",
+              "ToolTip": "C:\\Projects\\FirstMVCWebApp\\FirstMVCWebApp\\Views\\Auth\\Register.cshtml",
+              "RelativeToolTip": "FirstMVCWebApp\\Views\\Auth\\Register.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAUwAUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-29T17:23:24.188Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Projects\\FirstMVCWebApp\\FirstMVCWebApp\\Models\\User.cs",
+              "RelativeDocumentMoniker": "FirstMVCWebApp\\Models\\User.cs",
+              "ToolTip": "C:\\Projects\\FirstMVCWebApp\\FirstMVCWebApp\\Models\\User.cs",
+              "RelativeToolTip": "FirstMVCWebApp\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T17:23:14.044Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Projects\\FirstMVCWebApp\\FirstMVCWebApp\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "FirstMVCWebApp\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Projects\\FirstMVCWebApp\\FirstMVCWebApp\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "FirstMVCWebApp\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAUwDoAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T15:50:45.191Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Projects\\FirstMVCWebApp\\FirstMVCWebApp\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "FirstMVCWebApp\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Projects\\FirstMVCWebApp\\FirstMVCWebApp\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "FirstMVCWebApp\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T23:26:54.678Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Projects\\FirstMVCWebApp\\FirstMVCWebApp\\Program.cs",
               "RelativeDocumentMoniker": "FirstMVCWebApp\\Program.cs",
-              "ToolTip": "C:\\Projects\\FirstMVCWebApp\\FirstMVCWebApp\\Program.cs*",
-              "RelativeToolTip": "FirstMVCWebApp\\Program.cs*",
-              "ViewState": "AgIAAC0AAAAAAAAAAAAAAAgAAAA3AAAAAAAAAA==",
+              "ToolTip": "C:\\Projects\\FirstMVCWebApp\\FirstMVCWebApp\\Program.cs",
+              "RelativeToolTip": "FirstMVCWebApp\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAArwCAAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-29T14:42:27.144Z",
               "EditorCaption": "",
@@ -44,21 +147,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "DashboardController.cs",
-              "DocumentMoniker": "C:\\Projects\\FirstMVCWebApp\\FirstMVCWebApp\\Controllers\\DashboardController.cs",
-              "RelativeDocumentMoniker": "FirstMVCWebApp\\Controllers\\DashboardController.cs",
-              "ToolTip": "C:\\Projects\\FirstMVCWebApp\\FirstMVCWebApp\\Controllers\\DashboardController.cs",
-              "RelativeToolTip": "FirstMVCWebApp\\Controllers\\DashboardController.cs",
-              "ViewState": "AgIAACkAAAAAAAAAAAAIwDYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T23:26:54.678Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 8,
               "Title": "ProductForm.cshtml",
               "DocumentMoniker": "C:\\Projects\\FirstMVCWebApp\\FirstMVCWebApp\\Views\\Dashboard\\ProductForm.cshtml",
               "RelativeDocumentMoniker": "FirstMVCWebApp\\Views\\Dashboard\\ProductForm.cshtml",
@@ -71,7 +160,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 7,
               "Title": "UpdateProduct.cshtml",
               "DocumentMoniker": "C:\\Projects\\FirstMVCWebApp\\FirstMVCWebApp\\Views\\Dashboard\\UpdateProduct.cshtml",
               "RelativeDocumentMoniker": "FirstMVCWebApp\\Views\\Dashboard\\UpdateProduct.cshtml",

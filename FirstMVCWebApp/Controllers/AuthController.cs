@@ -7,11 +7,13 @@ using Microsoft.IdentityModel.Tokens;
 using System.IdentityModel.Tokens.Jwt;
 using System.Security.Claims;
 using System.Text;
+using Microsoft.AspNetCore.Identity;
 
 namespace FirstMVCWebApp.Controllers
 {
     public class AuthController(AppDbContext _context) : Controller
     {
+        private readonly PasswordHasher<User> _passwordHasher = new PasswordHasher<User>();
         public IActionResult Login()
         {
             ViewBag.SuccessMessage = TempData["SuccessMessage"];
@@ -37,9 +39,9 @@ namespace FirstMVCWebApp.Controllers
                 var user = new User
                 {
                     Email = dto.Email,
-                    Password = dto.Password,
-                    Username = dto.Username
+                    Username = dto.Username,
                 };
+                user.PasswordHash = _passwordHasher.HashPassword(user, dto.Password);
 
                 _context.Users.Add(user);
                 await _context.SaveChangesAsync();
@@ -58,34 +60,33 @@ namespace FirstMVCWebApp.Controllers
         {
             var isUserExists = _context.Users.FirstOrDefault(u => u.Email == dto.Email);
 
-            if (isUserExists == null || isUserExists.Password != dto.Password)
+            if (isUserExists == null)
+            {
+                ViewBag.ErrorMessage = "User does not exist with this email.";
+                return View("Login");
+            }
+
+            var result = _passwordHasher.VerifyHashedPassword(isUserExists, isUserExists.PasswordHash, dto.Password);
+
+
+            if (result == PasswordVerificationResult.Failed)
             {
                 ViewBag.ErrorMessage = "User does not exist with this email or invalid password.";
                 return View("Login");
             }
-            else
+
+            var token = GenerateJwtToken(dto);
+
+            Response.Cookies.Append("Jwt_key", token, new CookieOptions
             {
-                var token = GenerateJwtToken(dto);
-                if (isUserExists.Password == dto.Password)
-                {
-                    Response.Cookies.Append("Jwt_key", token, new CookieOptions
-                    {
-                        HttpOnly = true,
-                        Secure = true,
-                        SameSite = SameSiteMode.Strict,
-                        Expires = DateTime.UtcNow.AddMinutes(30)
-                    });
+                HttpOnly = true,
+                Secure = true,
+                SameSite = SameSiteMode.Strict,
+                Expires = DateTime.UtcNow.AddMinutes(30)
+            });
 
-                    return RedirectToAction("Index", "Dashboard");
-                }
-                else
-                {
-                    ViewBag.ErrorMessage = "Invalid password.";
-                    return View("Login");
-                }
-            }
+            return RedirectToAction("Index", "Dashboard");
         }
-
 
         public IActionResult LogoutUser()
         {
