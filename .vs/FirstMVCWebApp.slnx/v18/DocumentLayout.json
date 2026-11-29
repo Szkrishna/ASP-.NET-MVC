@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Projects\\FirstMVCWebApp\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{21FB9A66-5094-A9C6-8EF3-B344CDF5B58C}|FirstMVCWebApp\\FirstMVCWebApp.csproj|c:\\projects\\firstmvcwebapp\\firstmvcwebapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21FB9A66-5094-A9C6-8EF3-B344CDF5B58C}|FirstMVCWebApp\\FirstMVCWebApp.csproj|solutionrelative:firstmvcwebapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{21FB9A66-5094-A9C6-8EF3-B344CDF5B58C}|FirstMVCWebApp\\FirstMVCWebApp.csproj|c:\\projects\\firstmvcwebapp\\firstmvcwebapp\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{21FB9A66-5094-A9C6-8EF3-B344CDF5B58C}|FirstMVCWebApp\\FirstMVCWebApp.csproj|solutionrelative:firstmvcwebapp\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -27,12 +31,26 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Projects\\FirstMVCWebApp\\FirstMVCWebApp\\Program.cs",
+              "RelativeDocumentMoniker": "FirstMVCWebApp\\Program.cs",
+              "ToolTip": "C:\\Projects\\FirstMVCWebApp\\FirstMVCWebApp\\Program.cs*",
+              "RelativeToolTip": "FirstMVCWebApp\\Program.cs*",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAAgAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T14:42:27.144Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "DashboardController.cs",
               "DocumentMoniker": "C:\\Projects\\FirstMVCWebApp\\FirstMVCWebApp\\Controllers\\DashboardController.cs",
               "RelativeDocumentMoniker": "FirstMVCWebApp\\Controllers\\DashboardController.cs",
-              "ToolTip": "C:\\Projects\\FirstMVCWebApp\\FirstMVCWebApp\\Controllers\\DashboardController.cs*",
-              "RelativeToolTip": "FirstMVCWebApp\\Controllers\\DashboardController.cs*",
-              "ViewState": "AgIAACkAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
+              "ToolTip": "C:\\Projects\\FirstMVCWebApp\\FirstMVCWebApp\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "FirstMVCWebApp\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAIwDYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-28T23:26:54.678Z",
               "EditorCaption": "",
@@ -40,7 +58,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "ProductForm.cshtml",
               "DocumentMoniker": "C:\\Projects\\FirstMVCWebApp\\FirstMVCWebApp\\Views\\Dashboard\\ProductForm.cshtml",
               "RelativeDocumentMoniker": "FirstMVCWebApp\\Views\\Dashboard\\ProductForm.cshtml",
@@ -49,12 +67,11 @@
               "ViewState": "AgIAACgAAAAAAAAAAAAAACwAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-11-28T23:25:30.362Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "UpdateProduct.cshtml",
               "DocumentMoniker": "C:\\Projects\\FirstMVCWebApp\\FirstMVCWebApp\\Views\\Dashboard\\UpdateProduct.cshtml",
               "RelativeDocumentMoniker": "FirstMVCWebApp\\Views\\Dashboard\\UpdateProduct.cshtml",
@@ -63,7 +80,6 @@
               "ViewState": "AgIAAAcAAAAAAAAAAAAAACEAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-11-28T23:12:03.021Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             }
           ]

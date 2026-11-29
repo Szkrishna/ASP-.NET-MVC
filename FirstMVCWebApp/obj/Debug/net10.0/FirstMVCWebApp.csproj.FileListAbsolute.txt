@@ -243,3 +243,4 @@ C:\Projects\FirstMVCWebApp\FirstMVCWebApp\bin\Debug\net10.0\runtimes\win-x64\nat
 C:\Projects\FirstMVCWebApp\FirstMVCWebApp\bin\Debug\net10.0\runtimes\win-x86\native\msalruntime_x86.dll
 C:\Projects\FirstMVCWebApp\FirstMVCWebApp\obj\Debug\net10.0\FirstMVCWebApp.csproj.AssemblyReference.cache
 C:\Projects\FirstMVCWebApp\FirstMVCWebApp\obj\Debug\net10.0\FirstMVCWebApp.sourcelink.json
+C:\Projects\FirstMVCWebApp\FirstMVCWebApp\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
