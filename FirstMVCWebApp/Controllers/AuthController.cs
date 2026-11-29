@@ -27,10 +27,16 @@ namespace FirstMVCWebApp.Controllers
 
         public async Task<IActionResult> CreateUser(UserDto dto)
         {
-            if (dto == null || string.IsNullOrEmpty(dto.Username) || string.IsNullOrEmpty(dto.Email) || string.IsNullOrEmpty(dto.Password))
+            if (dto == null || string.IsNullOrEmpty(dto.Username) || string.IsNullOrEmpty(dto.Email) || string.IsNullOrEmpty(dto.Password) || string.IsNullOrEmpty(dto.ConfirmPassword))
             {
                 ViewBag.ErrorMessage = "All fields are required.";
-                return View("Register");
+                return RedirectToAction("Register");
+            }
+
+            if (dto.Password != dto.ConfirmPassword)
+            {
+                ViewBag.ErrorMessage = "Password and confirm password should be matching.";
+                return RedirectToAction("Register");
             }
 
             var existingUser = await _context.Users.FirstOrDefaultAsync(u => u.Email == dto.Email);
@@ -49,7 +55,7 @@ namespace FirstMVCWebApp.Controllers
             else
             {
                 ViewBag.ErrorMessage = "User with this email already exists.";
-                return View("Register");
+                return RedirectToAction("Register");
 
             }
             TempData["SuccessMessage"] = "User created successfully. Please log in.";
@@ -63,7 +69,7 @@ namespace FirstMVCWebApp.Controllers
             if (isUserExists == null)
             {
                 ViewBag.ErrorMessage = "User does not exist with this email.";
-                return View("Login");
+                return RedirectToAction("Login");
             }
 
             var result = _passwordHasher.VerifyHashedPassword(isUserExists, isUserExists.PasswordHash, dto.Password);
@@ -71,8 +77,8 @@ namespace FirstMVCWebApp.Controllers
 
             if (result == PasswordVerificationResult.Failed)
             {
-                ViewBag.ErrorMessage = "User does not exist with this email or invalid password.";
-                return View("Login");
+                ViewBag.ErrorMessage = "Invalid password.";
+                return RedirectToAction("Login");
             }
 
             var token = GenerateJwtToken(dto);
